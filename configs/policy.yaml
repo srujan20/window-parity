@@ -1,0 +1,94 @@
+# Parity policy for windowparity.
+#
+# Every threshold here is a decision about what counts as a parity failure, not
+# a fact about the data. The comment on each says who normally makes that choice
+# and what the experiments measured about it.
+
+events:
+  # Entities in the generated log. The parity checks are per entity per request,
+  # so this is the denominator of every rate in the documents.
+  entities: 400
+  # Days of history. The longest window below has to fit inside this with room
+  # for a warm up period, or the first requests would be comparing a full window
+  # against a partial one and reporting that as skew.
+  days: 45
+  # Mean events per entity per day, drawn from a Poisson process. Chosen so the
+  # count features have enough spread to distinguish two computations, and low
+  # enough that a seven day window is not saturated for every entity.
+  rate_per_day: 3.0
+
+lateness:
+  # The share of events whose ingest time is later than their event time. This is
+  # the whole subject: an event that happened before a request and arrived after
+  # it is present in every offline recomputation and absent from the online one.
+  # 0.15 is the shipped value and exp01 sweeps it, because the detection rates
+  # every document quotes are functions of it.
+  late_share: 0.15
+  # Mean lag in hours for the events that are late, drawn from an exponential.
+  # Six hours is a batch pipeline that runs four times a day and occasionally
+  # misses a run, which is the common case rather than the pathological one.
+  mean_lag_hours: 6.0
+  # Lag is capped here so a single event cannot sit outside every window and turn
+  # a lateness question into a data loss question. Those are different problems
+  # and conflating them would make the rates uninterpretable.
+  max_lag_hours: 72.0
+
+windows:
+  # The window lengths audited, in days. One day is shorter than the mean lag,
+  # seven is longer, and thirty is much longer, which is the range over which the
+  # damage from lateness goes from severe to negligible. exp02 measures where.
+  days: [1, 7, 30]
+
+features:
+  # The aggregates computed over each window. `count` is the one whose cross
+  # engine agreement is exact by construction, because it is integer arithmetic
+  # over the same interval, and it is the anchor every engine comparison is
+  # graded against. The float aggregates are where a tolerance question appears.
+  aggregates: [count, sum_amount, mean_amount, max_amount]
+
+parity:
+  # Two feature values disagree when they differ by more than this, relative to
+  # the offline value. Zero would be correct for `count` and wrong for the float
+  # aggregates, which is the finding in ADR-005 rather than a setting to tune.
+  relative_tolerance: 1.0e-09
+  # A parity check fails when the share of disagreeing rows exceeds this. The
+  # first value here was 0.0, on the reasoning that any disagreement is a bug.
+  # exp03 measured the cross engine disagreement rate on float aggregates with no
+  # lateness at all, which is a property of summation order rather than of the
+  # feature, and a limit of 0.0 failed every float aggregate on a log where
+  # nothing was late. This value sits above that measured floor.
+  max_disagreement_share: 0.02
+  # A parity failure that moves this share of decisions is material. Below it the
+  # feature values differ and nobody downstream experiences anything different,
+  # which is a real distinction and not a way of excusing a difference.
+  material_decision_flips: 0.01
+  # The Kolmogorov Smirnov significance level for the distribution check. The
+  # conventional 0.05, reported rather than assumed: exp04 measures what false
+  # alarm rate it produces on comparisons whose true skew is exactly zero.
+  ks_alpha: 0.05
+
+model:
+  # A frozen linear boundary on the windowed features, so the audit can ask
+  # whether a parity failure moved a decision rather than only whether the
+  # numbers differ. The weights are declared here rather than fitted, because a
+  # fitted boundary would make every published rate a statement about a fit.
+  weights:
+    count_1: 0.9
+    count_7: 0.12
+    mean_amount_1: 0.01
+  intercept: -4.5
+  # The probability above which the model acts. A decision is what a person
+  # downstream experiences, and a feature difference that moves no decision is a
+  # different event from one that does.
+  threshold: 0.5
+
+reporting:
+  # The prevalence every precision figure is quoted at. Declared rather than
+  # measured, because the corpus was built for coverage rather than to resemble
+  # a production base rate, and a precision quoted at the corpus's own prevalence
+  # would be a statement about the corpus.
+  assumed_prevalence: 0.05
+  # Replications for the rates measured over repeated draws. exp04 reports the
+  # Wilson interval on every rate, so this is the denominator a reader can check
+  # a claimed zero against.
+  replications: 400
