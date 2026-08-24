@@ -1,0 +1,610 @@
+{
+  "by_tolerance": {
+    "0.0": {
+      "count_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "count_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "count_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_1": {
+        "floor": 0.000625,
+        "high": 0.19633880154778963,
+        "low": 0.15895907137270407,
+        "measured_zero": false,
+        "successes": 283,
+        "trials": 1600,
+        "value": 0.176875
+      },
+      "mean_amount_30": {
+        "floor": 0.000625,
+        "high": 0.7444956787131664,
+        "low": 0.7006854806047907,
+        "measured_zero": false,
+        "successes": 1157,
+        "trials": 1600,
+        "value": 0.723125
+      },
+      "mean_amount_7": {
+        "floor": 0.000625,
+        "high": 0.5922043736957293,
+        "low": 0.5437192855918261,
+        "measured_zero": false,
+        "successes": 909,
+        "trials": 1600,
+        "value": 0.568125
+      },
+      "sum_amount_1": {
+        "floor": 0.000625,
+        "high": 0.20995620897365666,
+        "low": 0.17152879096554038,
+        "measured_zero": false,
+        "successes": 304,
+        "trials": 1600,
+        "value": 0.19
+      },
+      "sum_amount_30": {
+        "floor": 0.000625,
+        "high": 0.8152656636883869,
+        "low": 0.7758152033052031,
+        "measured_zero": false,
+        "successes": 1274,
+        "trials": 1600,
+        "value": 0.79625
+      },
+      "sum_amount_7": {
+        "floor": 0.000625,
+        "high": 0.6502423432725493,
+        "low": 0.6028998845749165,
+        "measured_zero": false,
+        "successes": 1003,
+        "trials": 1600,
+        "value": 0.626875
+      }
+    },
+    "1e-06": {
+      "count_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "count_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "count_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "sum_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "sum_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "sum_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      }
+    },
+    "1e-09": {
+      "count_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "count_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "count_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "sum_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "sum_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "sum_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      }
+    },
+    "1e-12": {
+      "count_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "count_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "count_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "sum_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "sum_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "sum_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      }
+    },
+    "1e-15": {
+      "count_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "count_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "count_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "max_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "mean_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "sum_amount_1": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      },
+      "sum_amount_30": {
+        "floor": 0.000625,
+        "high": 0.0035318308729767496,
+        "low": 0.00011033636778615976,
+        "measured_zero": false,
+        "successes": 1,
+        "trials": 1600,
+        "value": 0.000625
+      },
+      "sum_amount_7": {
+        "floor": 0.000625,
+        "high": 0.0023951611922532253,
+        "low": 2.168404344971009e-19,
+        "measured_zero": true,
+        "successes": 0,
+        "trials": 1600,
+        "value": 0.0
+      }
+    }
+  },
+  "configured_tolerance": 1e-09,
+  "disagreement_at_configured_tolerance": {
+    "floor": 5.208333333333334e-05,
+    "high": 0.0002000359578541339,
+    "low": 1.3552527156068805e-20,
+    "measured_zero": true,
+    "successes": 0,
+    "trials": 19200,
+    "value": 0.0
+  },
+  "exact_disagreement_on_order_dependent": {
+    "floor": 0.00010416666666666667,
+    "high": 0.5235324821930711,
+    "low": 0.5035400180262242,
+    "measured_zero": false,
+    "successes": 4930,
+    "trials": 9600,
+    "value": 0.5135416666666667
+  },
+  "exact_disagreement_on_order_independent": {
+    "floor": 0.00010416666666666667,
+    "high": 0.0003999919029448283,
+    "low": 2.710505431213761e-20,
+    "measured_zero": true,
+    "successes": 0,
+    "trials": 9600,
+    "value": 0.0
+  },
+  "order_dependent_features": [
+    "sum_amount_1",
+    "mean_amount_1",
+    "sum_amount_7",
+    "mean_amount_7",
+    "sum_amount_30",
+    "mean_amount_30"
+  ],
+  "order_independent_features": [
+    "count_1",
+    "max_amount_1",
+    "count_7",
+    "max_amount_7",
+    "count_30",
+    "max_amount_30"
+  ],
+  "replications": 4,
+  "rows_compared": 1600,
+  "smallest_tolerance_with_no_disagreement": 1e-12,
+  "tolerances": [
+    0.0,
+    1e-15,
+    1e-12,
+    1e-09,
+    1e-06
+  ],
+  "worst_float_feature": "sum_amount_30",
+  "worst_float_share": 0.79625
+}

@@ -1,0 +1,173 @@
+{
+  "checks_that_need_an_ingest_time": [
+    "row_replay",
+    "decision"
+  ],
+  "decision_flip_share": {
+    "max": 0.04,
+    "mean": 0.020874999999999998,
+    "median": 0.02,
+    "min": 0.005,
+    "p95": 0.035124999999999997
+  },
+  "detection": {
+    "decision": {
+      "floor": 0.02631578947368421,
+      "high": 0.9999999999999999,
+      "low": 0.908190131774416,
+      "measured_zero": false,
+      "successes": 38,
+      "trials": 38,
+      "value": 1.0
+    },
+    "distribution": {
+      "floor": 0.02631578947368421,
+      "high": 0.09180986822558396,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 38,
+      "value": 0.0
+    },
+    "row_backfill": {
+      "floor": 0.02631578947368421,
+      "high": 0.09180986822558396,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 38,
+      "value": 0.0
+    },
+    "row_replay": {
+      "floor": 0.02631578947368421,
+      "high": 0.9999999999999999,
+      "low": 0.908190131774416,
+      "measured_zero": false,
+      "successes": 38,
+      "trials": 38,
+      "value": 1.0
+    },
+    "schema": {
+      "floor": 0.02631578947368421,
+      "high": 0.09180986822558396,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 38,
+      "value": 0.0
+    }
+  },
+  "false_alarms": {
+    "decision": {
+      "floor": 0.025,
+      "high": 0.08762160119728665,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 40,
+      "value": 0.0
+    },
+    "distribution": {
+      "floor": 0.025,
+      "high": 0.08762160119728665,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 40,
+      "value": 0.0
+    },
+    "row_backfill": {
+      "floor": 0.025,
+      "high": 0.08762160119728665,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 40,
+      "value": 0.0
+    },
+    "row_replay": {
+      "floor": 0.025,
+      "high": 0.08762160119728665,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 40,
+      "value": 0.0
+    },
+    "schema": {
+      "floor": 0.025,
+      "high": 0.08762160119728665,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 40,
+      "value": 0.0
+    }
+  },
+  "fired_overall": {
+    "decision": {
+      "floor": 0.025,
+      "high": 0.9861793326138516,
+      "low": 0.8349612263085903,
+      "measured_zero": false,
+      "successes": 38,
+      "trials": 40,
+      "value": 0.95
+    },
+    "distribution": {
+      "floor": 0.025,
+      "high": 0.08762160119728665,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 40,
+      "value": 0.0
+    },
+    "row_backfill": {
+      "floor": 0.025,
+      "high": 0.08762160119728665,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 40,
+      "value": 0.0
+    },
+    "row_replay": {
+      "floor": 0.025,
+      "high": 1.0,
+      "low": 0.9123783988027135,
+      "measured_zero": false,
+      "successes": 40,
+      "trials": 40,
+      "value": 1.0
+    },
+    "schema": {
+      "floor": 0.025,
+      "high": 0.08762160119728665,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 40,
+      "value": 0.0
+    }
+  },
+  "material_logs": 38,
+  "replications": 40,
+  "skew_share": {
+    "max": 0.14,
+    "mean": 0.10500000000000001,
+    "median": 0.105,
+    "min": 0.08,
+    "p95": 0.12562499999999996
+  },
+  "verdicts": {
+    "not-checkable": 0,
+    "parity-holds": 0,
+    "skew-detected": 40
+  },
+  "verdicts_without_ingest_time": {
+    "not-checkable": 40,
+    "parity-holds": 0,
+    "skew-detected": 0
+  }
+}

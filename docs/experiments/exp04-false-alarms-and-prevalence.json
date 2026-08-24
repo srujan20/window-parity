@@ -1,0 +1,204 @@
+{
+  "declared_prevalence": 0.05,
+  "detection": {
+    "decision": {
+      "floor": 0.05,
+      "high": 1.0,
+      "low": 0.8388748419471806,
+      "measured_zero": false,
+      "successes": 20,
+      "trials": 20,
+      "value": 1.0
+    },
+    "distribution": {
+      "floor": 0.05,
+      "high": 0.16112515805281938,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 20,
+      "value": 0.0
+    },
+    "row_backfill": {
+      "floor": 0.05,
+      "high": 0.16112515805281938,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 20,
+      "value": 0.0
+    },
+    "row_replay": {
+      "floor": 0.05,
+      "high": 1.0,
+      "low": 0.8388748419471806,
+      "measured_zero": false,
+      "successes": 20,
+      "trials": 20,
+      "value": 1.0
+    },
+    "schema": {
+      "floor": 0.05,
+      "high": 0.16112515805281938,
+      "low": 0.0,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 20,
+      "value": 0.0
+    }
+  },
+  "false_alarms": {
+    "decision": {
+      "floor": 0.04,
+      "high": 0.13319225093904846,
+      "low": 1.3877787807814457e-17,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 25,
+      "value": 0.0
+    },
+    "distribution": {
+      "floor": 0.04,
+      "high": 0.13319225093904846,
+      "low": 1.3877787807814457e-17,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 25,
+      "value": 0.0
+    },
+    "row_backfill": {
+      "floor": 0.04,
+      "high": 0.13319225093904846,
+      "low": 1.3877787807814457e-17,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 25,
+      "value": 0.0
+    },
+    "row_replay": {
+      "floor": 0.04,
+      "high": 0.13319225093904846,
+      "low": 1.3877787807814457e-17,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 25,
+      "value": 0.0
+    },
+    "schema": {
+      "floor": 0.04,
+      "high": 0.13319225093904846,
+      "low": 1.3877787807814457e-17,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 25,
+      "value": 0.0
+    }
+  },
+  "features_in_the_family": 12,
+  "ks_alpha": 0.05,
+  "material_logs": 20,
+  "precision_by_prevalence": {
+    "decision": {
+      "0.01": 1.0,
+      "0.05": 1.0,
+      "0.1": 1.0,
+      "0.25": 1.0,
+      "0.5": 1.0
+    },
+    "distribution": {
+      "0.01": null,
+      "0.05": null,
+      "0.1": null,
+      "0.25": null,
+      "0.5": null
+    },
+    "row_backfill": {
+      "0.01": null,
+      "0.05": null,
+      "0.1": null,
+      "0.25": null,
+      "0.5": null
+    },
+    "row_replay": {
+      "0.01": 1.0,
+      "0.05": 1.0,
+      "0.1": 1.0,
+      "0.25": 1.0,
+      "0.5": 1.0
+    },
+    "schema": {
+      "0.01": null,
+      "0.05": null,
+      "0.1": null,
+      "0.25": null,
+      "0.5": null
+    }
+  },
+  "prevalences": [
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "replications": 25,
+  "representational_alarms_at_exact": {
+    "distribution": {
+      "floor": 0.04,
+      "high": 0.13319225093904846,
+      "low": 1.3877787807814457e-17,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 25,
+      "value": 0.0
+    },
+    "row_backfill": {
+      "floor": 0.04,
+      "high": 0.9999999999999999,
+      "low": 0.8668077490609515,
+      "measured_zero": false,
+      "successes": 25,
+      "trials": 25,
+      "value": 1.0
+    },
+    "schema": {
+      "floor": 0.04,
+      "high": 0.13319225093904846,
+      "low": 1.3877787807814457e-17,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 25,
+      "value": 0.0
+    }
+  },
+  "representational_alarms_at_tolerance": {
+    "distribution": {
+      "floor": 0.04,
+      "high": 0.13319225093904846,
+      "low": 1.3877787807814457e-17,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 25,
+      "value": 0.0
+    },
+    "row_backfill": {
+      "floor": 0.04,
+      "high": 0.13319225093904846,
+      "low": 1.3877787807814457e-17,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 25,
+      "value": 0.0
+    },
+    "schema": {
+      "floor": 0.04,
+      "high": 0.13319225093904846,
+      "low": 1.3877787807814457e-17,
+      "measured_zero": true,
+      "successes": 0,
+      "trials": 25,
+      "value": 0.0
+    }
+  },
+  "resolution_floor": 0.0025
+}

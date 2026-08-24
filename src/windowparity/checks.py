@@ -86,10 +86,21 @@ def disagreements(left: pd.DataFrame, right: pd.DataFrame, policy: Policy) -> di
         b = right[name].to_numpy(dtype=float)
         both_missing = np.isnan(a) & np.isnan(b)
         one_missing = np.isnan(a) ^ np.isnan(b)
-        scale = np.maximum(np.abs(a), np.abs(b))
-        close = np.abs(a - b) <= np.maximum(
-            policy.parity.relative_tolerance * scale, ABSOLUTE_FLOOR
-        )
+        if policy.parity.relative_tolerance == 0.0:
+            # Exact means exact, and this branch exists because the version
+            # without it was wrong in a way that flattered the tool. The absolute
+            # floor below is there so a comparison against zero is defined, and
+            # applying it at a zero tolerance quietly turned "these must be
+            # identical" into "these must agree to a millionth of a millionth".
+            # The cross engine experiment then reported that a float sum over a
+            # hundred terms agreed exactly, which is not true and is exactly the
+            # claim the experiment exists to test.
+            close = a == b
+        else:
+            scale = np.maximum(np.abs(a), np.abs(b))
+            close = np.abs(a - b) <= np.maximum(
+                policy.parity.relative_tolerance * scale, ABSOLUTE_FLOOR
+            )
         masks[name] = ~(both_missing | (close & ~one_missing))
     return masks
 

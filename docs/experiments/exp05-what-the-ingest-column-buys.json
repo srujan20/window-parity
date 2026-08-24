@@ -1,0 +1,114 @@
+{
+  "estimate_by_sample": {
+    "0.01": {
+      "max": 0.25,
+      "median": 0.0,
+      "min": 0.0,
+      "sd": 0.10000000000000002
+    },
+    "0.05": {
+      "max": 0.2,
+      "median": 0.1,
+      "min": 0.0,
+      "sd": 0.07228416147400481
+    },
+    "0.1": {
+      "max": 0.2,
+      "median": 0.1,
+      "min": 0.0,
+      "sd": 0.0521266486549826
+    },
+    "0.25": {
+      "max": 0.17,
+      "median": 0.095,
+      "min": 0.07,
+      "sd": 0.027092434368288135
+    },
+    "0.5": {
+      "max": 0.13,
+      "median": 0.105,
+      "min": 0.06,
+      "sd": 0.018592673288153054
+    },
+    "1.0": {
+      "max": 0.13,
+      "median": 0.09875,
+      "min": 0.065,
+      "sd": 0.01686342195404005
+    }
+  },
+  "fired_by_sample": {
+    "0.01": {
+      "floor": 0.05,
+      "high": 0.4160174322518936,
+      "low": 0.08065766257979809,
+      "measured_zero": false,
+      "successes": 4,
+      "trials": 20,
+      "value": 0.2
+    },
+    "0.05": {
+      "floor": 0.05,
+      "high": 0.8881382985923343,
+      "low": 0.531299122381256,
+      "measured_zero": false,
+      "successes": 15,
+      "trials": 20,
+      "value": 0.75
+    },
+    "0.1": {
+      "floor": 0.05,
+      "high": 0.9911185511992047,
+      "low": 0.763868806553258,
+      "measured_zero": false,
+      "successes": 19,
+      "trials": 20,
+      "value": 0.95
+    },
+    "0.25": {
+      "floor": 0.05,
+      "high": 1.0,
+      "low": 0.8388748419471806,
+      "measured_zero": false,
+      "successes": 20,
+      "trials": 20,
+      "value": 1.0
+    },
+    "0.5": {
+      "floor": 0.05,
+      "high": 1.0,
+      "low": 0.8388748419471806,
+      "measured_zero": false,
+      "successes": 20,
+      "trials": 20,
+      "value": 1.0
+    },
+    "1.0": {
+      "floor": 0.05,
+      "high": 1.0,
+      "low": 0.8388748419471806,
+      "measured_zero": false,
+      "successes": 20,
+      "trials": 20,
+      "value": 1.0
+    }
+  },
+  "material_logs": 20,
+  "replications": 20,
+  "requests_per_log": 400,
+  "samples": [
+    0.01,
+    0.05,
+    0.1,
+    0.25,
+    0.5,
+    1.0
+  ],
+  "smallest_sample_that_always_fires": 0.25,
+  "threshold": 0.02,
+  "true_skew_share": {
+    "max": 0.13,
+    "median": 0.09875,
+    "min": 0.065
+  }
+}

@@ -109,6 +109,26 @@ def test_two_missing_values_agree_and_a_missing_against_a_number_does_not(tiny_p
     assert disagreements(left, right, tiny_policy)[column][0]
 
 
+def test_a_zero_tolerance_means_exact_rather_than_nearly_exact(tiny_policy, frames):
+    """Pins the fix for a comparison that could not fail the way it was asked to.
+
+    The first version applied an absolute floor of 1e-12 whatever the configured
+    relative tolerance, so a request for exact equality became a request for
+    agreement to within a millionth of a millionth. Two float sums differing in
+    their last bits passed, and the cross engine experiment duly reported that
+    they agreed exactly. They do not.
+    """
+    left = frames[MODE_OFFLINE].frame.copy()
+    right = left.copy()
+    column = next(name for name in left.columns if name.startswith("sum_amount"))
+    value = float(left.loc[0, column])
+    right.loc[0, column] = np.nextafter(value, np.inf)
+
+    exact = replace(tiny_policy, parity=replace(tiny_policy.parity, relative_tolerance=0.0))
+    assert disagreements(left, right, exact)[column][0], "one ulp apart is not identical"
+    assert not disagreements(left, right, tiny_policy)[column][0], "and it is within tolerance"
+
+
 def test_a_comparison_across_different_entities_is_refused(tiny_policy, frames):
     left = frames[MODE_OFFLINE].frame
     shuffled = left.iloc[::-1].reset_index(drop=True)
