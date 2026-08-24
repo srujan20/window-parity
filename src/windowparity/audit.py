@@ -33,7 +33,6 @@ import numpy as np
 
 from .checks import CHECKS, CheckResult, disagreements, run_check
 from .config import Policy
-from .errors import UnanswerableError
 from .events import EventLog
 from .features import (
     MODE_OFFLINE,
@@ -155,9 +154,9 @@ def audit(log: EventLog, policy: Policy, *, has_ingest_time: bool = True) -> Aud
     this to False says the audit is not allowed to read them, which is the
     situation a team with an event time only store is in.
     """
-    if log.frame.empty:
-        raise UnanswerableError("an empty event log has no features to compare")
-
+    # There is deliberately no empty log guard here. `EventLog` refuses one at
+    # construction, so a guard in this function could never fire, and a guard that
+    # cannot fire is a guard that misleads a reader about where the check lives.
     offline = compute(log, policy, MODE_OFFLINE)
     backfill = compute(log, policy, MODE_ONLINE_BACKFILL)
     replay = compute(log, policy, MODE_ONLINE_REPLAY)
