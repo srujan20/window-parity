@@ -59,26 +59,29 @@ blockquote { margin: 6pt 0 6pt 10pt; padding-left: 8pt; border-left: 1pt solid #
 FOOTER = (
     '<div style="width:100%;font-size:8pt;font-family:Helvetica,Arial,sans-serif;'
     'padding:0 16mm;display:flex;justify-content:space-between;color:#000;">'
-    "<span>Srujan Sadineni  |  eval-churn-gate</span>"
+    "<span>Srujan Sadineni  |  window-parity</span>"
     '<span class="pageNumber"></span></div>'
 )
 HEADER = '<div style="font-size:0"></div>'
 
 COVER_ROWS = (
-    ("Regressions the shipped aggregate gate catches", "mean_threshold_detection", ""),
-    ("Regressions the combined gate catches", "combined_detection", ""),
-    ("What that costs on a clean release", "combined_false_block", ""),
-    ("A collapsed slice, seen by the aggregate gate", "mean_threshold_on_compensating", ""),
-    ("The same slice, seen by the slice scan", "slice_scan_on_compensating", ""),
-    ("Items flipped by run to run noise alone", "churn_floor_median", ""),
-    ("Of that movement, cancelled by the net", "median_hidden_share", ""),
-    ("Rank correlation of the delta with the churn", "correlation", ""),
-    ("Churn across the same near zero delta, lowest", "flip_min", ""),
-    ("Churn across the same near zero delta, highest", "flip_max", ""),
-    ("Smallest detectable regression, paired", "mde_paired", ""),
-    ("The same, comparing two averages", "mde_unpaired", ""),
-    ("A regression of exactly the threshold size, caught", "coin_flip", ""),
-    ("Comparisons where the honest answer is I cannot tell", "undecidable_share", ""),
+    ("What the parity check everybody ships detects", "backfill_detection", ""),
+    ("What the point in time replay check detects", "replay_detection", ""),
+    ("Requests where serving read a different value", "median_skew_share", ""),
+    ("Requests whose decision changed", "median_decision_flips", ""),
+    ("Logs returning not-checkable without an ingest time", "not_checkable_share", ""),
+    ("Logs passing without an ingest time", "passes_without_ingest_time", ""),
+    ("Disagreement rate across window lengths, spread", "rate_spread", " times"),
+    ("Severity across window lengths, spread", "severity_spread", " times"),
+    (
+        "Cross engine disagreement, order independent aggregates",
+        "engine_exact_order_independent",
+        "",
+    ),
+    ("Cross engine disagreement, order dependent aggregates", "engine_exact_order_dependent", ""),
+    ("Exact equality firing on frames one ulp apart", "ulp_exact_alarm", ""),
+    ("Share of requests that has to be replayed", "sample_that_always_fires", ""),
+    ("What the replay costs, against the offline pass", "bench_replay_ratio", " times"),
     ("Tests, all of them measured", "tests_total", ""),
     ("Line coverage", "coverage_line_pct", " percent"),
 )
@@ -91,10 +94,11 @@ def cover_html() -> str:
         for label, key, suffix in COVER_ROWS
     )
     return f"""<div class="cover">
-<h1>eval-churn-gate</h1>
-<p class="subject">Defense guide. An aggregate score delta is a function of two
-numbers, and two numbers cannot distinguish nothing changing from half the items
-improving while half regress. This is what that costs, measured.</p>
+<h1>window-parity</h1>
+<p class="subject">Defense guide. A windowed feature has three computations and
+every training and serving parity check assumes it has two. The one a parity check
+compares against is identical to the offline value by construction, so it cannot
+detect the skew a windowed feature actually has. This is what that costs, measured.</p>
 <table><tbody>{rows}</tbody></table>
 <p class="note">Every figure above is produced by code in the repository, re-measured
 by CI on every push, and checked against the prose of this document by

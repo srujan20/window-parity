@@ -47,6 +47,18 @@ WHITESPACE = re.compile(r"\s+")
 # Structural numbers that are part of the design rather than measurements, each
 # with the reason it is not something the code re-measures.
 STRUCTURAL_NUMBERS = {
+    "06": "the exponent of a scientific notation tolerance, 1e-06",
+    "09": "the exponent of a scientific notation tolerance, 1e-09",
+    "12": "the exponent of a scientific notation tolerance, 1e-12",
+    "15": "the exponent of a scientific notation tolerance, 1e-15",
+    "0.1": "a lateness share and a replay sample share in a sweep",
+    "0.3": "a lateness share in a sweep",
+    "0.6": "a lateness share in a sweep",
+    "20": "a request count in the sampling table",
+    "40": "a request count in the sampling table",
+    "200": "a request count in the sampling table",
+    "1600": "an entity count in the latency benchmark",
+    "6400": "an entity count in the latency benchmark",
     "0": "a count of zero in prose",
     "1": "a single item, an exit code, or the one day window",
     "2": "an exit code, or a pair",

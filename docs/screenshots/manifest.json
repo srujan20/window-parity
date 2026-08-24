@@ -1,0 +1,80 @@
+{
+  "shots": [
+    {
+      "image": "docs/screenshots/audit-skew-detected.png",
+      "report": ".cache/reports/skewed.html",
+      "framed_by": [
+        "What each check decided, and what it was able to read",
+        "What actually happened, which a real audit does not have"
+      ],
+      "caption": "Five checks on one log, with what each one could read beside its verdict",
+      "device_scale_factor": 2,
+      "badge": {
+        "colour": "rgb(92, 17, 17)",
+        "background": "rgb(251, 220, 220)",
+        "border": "rgb(92, 17, 17)",
+        "visible": true,
+        "text": "skew-detected",
+        "contrast_ratio": 10.61
+      },
+      "bytes": 131879
+    },
+    {
+      "image": "docs/screenshots/audit-truth.png",
+      "report": ".cache/reports/skewed.html",
+      "framed_by": [
+        "What actually happened, which a real audit does not have",
+        "Where the skew landed, by feature"
+      ],
+      "caption": "The truth a real audit does not have, which is what grades the checks",
+      "device_scale_factor": 2,
+      "badge": {
+        "colour": "rgb(92, 17, 17)",
+        "background": "rgb(251, 220, 220)",
+        "border": "rgb(92, 17, 17)",
+        "visible": true,
+        "text": "skew-detected",
+        "contrast_ratio": 10.61
+      },
+      "bytes": 48734
+    },
+    {
+      "image": "docs/screenshots/audit-per-feature.png",
+      "report": ".cache/reports/skewed.html",
+      "framed_by": [
+        "Where the skew landed, by feature",
+        null
+      ],
+      "caption": "The same rate across every window, and severity that is not the same at all",
+      "device_scale_factor": 2,
+      "badge": {
+        "colour": "rgb(92, 17, 17)",
+        "background": "rgb(251, 220, 220)",
+        "border": "rgb(92, 17, 17)",
+        "visible": true,
+        "text": "skew-detected",
+        "contrast_ratio": 10.61
+      },
+      "bytes": 128808
+    },
+    {
+      "image": "docs/screenshots/audit-not-checkable.png",
+      "report": ".cache/reports/blind.html",
+      "framed_by": [
+        "What each check decided, and what it was able to read",
+        "What actually happened, which a real audit does not have"
+      ],
+      "caption": "A log with no ingest time: the strongest checks skipped, and exit 2 rather than 0",
+      "device_scale_factor": 2,
+      "badge": {
+        "colour": "rgb(74, 55, 8)",
+        "background": "rgb(253, 240, 211)",
+        "border": "rgb(74, 55, 8)",
+        "visible": true,
+        "text": "not-checkable",
+        "contrast_ratio": 10.09
+      },
+      "bytes": 124988
+    }
+  ]
+}

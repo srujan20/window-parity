@@ -1,0 +1,15 @@
+# Pinned for the job that publishes figures. The test suite asserts properties and
+# inequalities, so it runs on three Python versions against whatever resolves. The
+# published rates are re-measured only in the receipts job, with these exact
+# versions, because a rate over four hundred logs is worth nothing if it moves
+# with a minor bump.
+#
+# pyspark is pinned here as well as declared as an extra, and it is the one that
+# matters most: the cross engine result in ADR-005 is a statement about two
+# specific implementations, and a Spark minor version could legitimately change
+# the order it combines terms in and therefore the number.
+numpy==2.4.4
+pandas==2.3.3
+scipy==1.17.1
+PyYAML==6.0.3
+pyspark==4.0.4

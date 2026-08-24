@@ -314,7 +314,10 @@ def build_metrics(*, skip_tests: bool, skip_experiments: bool) -> dict[str, obje
     for tolerance, entry in exp03["by_tolerance"].items():
         key = tolerance.replace(".", "_").replace("-", "m").replace("+", "p")
         for feature, rate in entry.items():
-            metrics[f"cell_tol_{key}_{feature}"] = three(rate["value"])
+            # Four decimals rather than three, because the 1e-15 row is where the
+            # disagreement is smallest and rounding it to three would publish a
+            # zero for a row whose whole purpose is to show a non zero.
+            metrics[f"cell_tol_{key}_{feature}"] = four(rate["value"])
     for sample, entry in exp05["fired_by_sample"].items():
         metrics[f"cell_sample_{sample.replace('.', '_')}"] = three(entry["value"])
     for row in bench["rows"]:
