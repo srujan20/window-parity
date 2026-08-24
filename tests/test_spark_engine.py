@@ -18,6 +18,7 @@ where the Spark path had quietly stopped running.
 from __future__ import annotations
 
 from dataclasses import replace
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -30,6 +31,8 @@ from windowparity.features import (
     compute,
     feature_name,
 )
+
+REPO = Path(__file__).resolve().parents[1]
 
 pytestmark = pytest.mark.spark
 
@@ -150,3 +153,32 @@ def test_the_two_engines_agree_about_the_skew_they_report(tiny_policy, late_log,
 def _skew_share(left, right, policy) -> float:
     masks = disagreements(left.frame, right.frame, policy)
     return float(np.stack(list(masks.values())).any(axis=0).mean())
+
+
+def test_the_engines_command_reports_both_columns(capsys):
+    """The CLI path, which is the only caller of the exact against tolerant split."""
+    from windowparity.cli import main
+
+    code = main(
+        [
+            "engines",
+            "--seed",
+            "4",
+            "--late-share",
+            "0",
+            "--policy",
+            str(REPO / "configs" / "policy.yaml"),
+        ]
+    )
+    printed = capsys.readouterr().out
+    assert code in (0, 1)
+    assert "pandas against spark" in printed
+    assert "at tolerance" in printed
+    assert "count_1" in printed
+
+
+def test_the_engines_command_refuses_an_unknown_mode(capsys):
+    from windowparity.engines.spark import compute_spark
+
+    with pytest.raises(Exception, match="unknown mode"):
+        compute_spark(None, None, "hopeful")

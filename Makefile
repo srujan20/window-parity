@@ -7,6 +7,7 @@ help:
 	@echo "lint         ruff check and format check"
 	@echo "test         pytest with coverage, writing reports/"
 	@echo "spark-test   the cross engine tests, which need the spark extra and a JVM"
+	@echo "full-test    both suites together, which is where the published coverage comes from"
 	@echo "experiments  re-run all five, writing docs/experiments/*.json"
 	@echo "bench        time the three feature computations at five log sizes"
 	@echo "charts       redraw the cost chart from the benchmark json"
@@ -26,12 +27,18 @@ lint:
 # The spark marker is deselected here rather than in addopts, so the lean install
 # runs everything it can and the cross engine tests are one explicit target away.
 test:
-	$(PY) -m pytest -q -m "not spark" --junitxml=reports/junit.xml \
-		--cov=windowparity --cov-report=json:reports/coverage.json \
+	$(PY) -m pytest -q -m "not spark" --junitxml=reports/junit-lean.xml \
+		--cov=windowparity --cov-report=json:reports/coverage-lean.json \
 		--cov-report=xml:reports/coverage.xml --cov-report=term-missing
 
 spark-test:
 	$(PY) -m pytest -q -m spark
+
+# The run that produces the published coverage number, because it is the one that
+# exercises the Spark engine. Needs the spark extra and a JVM.
+full-test:
+	$(PY) -m pytest -q --junitxml=reports/junit-full.xml \
+		--cov=windowparity --cov-report=json:reports/coverage-full.json
 
 experiments:
 	$(PY) experiments/exp01_the_check_that_cannot_fail.py
@@ -55,7 +62,7 @@ receipts:
 	$(PY) tools/collect_metrics.py --skip-tests
 	$(PY) tools/check_numbers.py --strict
 
-verify: lint test receipts
+verify: lint test full-test receipts
 
 evidence:
 	$(PY) tools/render_diagram.py

@@ -1,0 +1,729 @@
+{
+  "anchors": {
+    "backfill_detection": [
+      "detects {} of"
+    ],
+    "backfill_false_alarms": [
+      "false alarm rate of {}"
+    ],
+    "bench_events_largest": [
+      "{} events in the log"
+    ],
+    "bench_largest_entities": [
+      "out to {} entities"
+    ],
+    "bench_linearity": [
+      "a linearity ratio of {}"
+    ],
+    "bench_offline_large_ms": [
+      "{} ms at the largest"
+    ],
+    "bench_offline_small_ms": [
+      "offline pass takes {} ms"
+    ],
+    "bench_python": [
+      "Python {}"
+    ],
+    "bench_repeats": [
+      "{} timed repeats"
+    ],
+    "bench_replay_large_ms": [
+      "replay pass takes {} ms"
+    ],
+    "bench_replay_ratio": [
+      "{} times the offline pass"
+    ],
+    "bench_smallest_entities": [
+      "from {} entities"
+    ],
+    "cell_alarm_decision": [
+      "| {} |"
+    ],
+    "cell_alarm_distribution": [
+      "| {} |"
+    ],
+    "cell_alarm_row_backfill": [
+      "| {} |"
+    ],
+    "cell_alarm_row_replay": [
+      "| {} |"
+    ],
+    "cell_alarm_schema": [
+      "| {} |"
+    ],
+    "cell_bench_100_events": [
+      "| {} |"
+    ],
+    "cell_bench_100_offline": [
+      "| {} |"
+    ],
+    "cell_bench_100_offline_p95": [
+      "| {} |"
+    ],
+    "cell_bench_100_ratio": [
+      "| {} |"
+    ],
+    "cell_bench_100_replay": [
+      "| {} |"
+    ],
+    "cell_bench_1600_events": [
+      "| {} |"
+    ],
+    "cell_bench_1600_offline": [
+      "| {} |"
+    ],
+    "cell_bench_1600_offline_p95": [
+      "| {} |"
+    ],
+    "cell_bench_1600_ratio": [
+      "| {} |"
+    ],
+    "cell_bench_1600_replay": [
+      "| {} |"
+    ],
+    "cell_bench_25600_events": [
+      "| {} |"
+    ],
+    "cell_bench_25600_offline": [
+      "| {} |"
+    ],
+    "cell_bench_25600_offline_p95": [
+      "| {} |"
+    ],
+    "cell_bench_25600_ratio": [
+      "| {} |"
+    ],
+    "cell_bench_25600_replay": [
+      "| {} |"
+    ],
+    "cell_bench_400_events": [
+      "| {} |"
+    ],
+    "cell_bench_400_offline": [
+      "| {} |"
+    ],
+    "cell_bench_400_offline_p95": [
+      "| {} |"
+    ],
+    "cell_bench_400_ratio": [
+      "| {} |"
+    ],
+    "cell_bench_400_replay": [
+      "| {} |"
+    ],
+    "cell_bench_6400_events": [
+      "| {} |"
+    ],
+    "cell_bench_6400_offline": [
+      "| {} |"
+    ],
+    "cell_bench_6400_offline_p95": [
+      "| {} |"
+    ],
+    "cell_bench_6400_ratio": [
+      "| {} |"
+    ],
+    "cell_bench_6400_replay": [
+      "| {} |"
+    ],
+    "cell_detect_decision": [
+      "| {} |"
+    ],
+    "cell_detect_distribution": [
+      "| {} |"
+    ],
+    "cell_detect_row_backfill": [
+      "| {} |"
+    ],
+    "cell_detect_row_replay": [
+      "| {} |"
+    ],
+    "cell_detect_schema": [
+      "| {} |"
+    ],
+    "cell_rate_0_05_1": [
+      "| {} |"
+    ],
+    "cell_rate_0_05_30": [
+      "| {} |"
+    ],
+    "cell_rate_0_05_7": [
+      "| {} |"
+    ],
+    "cell_rate_0_0_1": [
+      "| {} |"
+    ],
+    "cell_rate_0_0_30": [
+      "| {} |"
+    ],
+    "cell_rate_0_0_7": [
+      "| {} |"
+    ],
+    "cell_rate_0_15_1": [
+      "| {} |"
+    ],
+    "cell_rate_0_15_30": [
+      "| {} |"
+    ],
+    "cell_rate_0_15_7": [
+      "| {} |"
+    ],
+    "cell_rate_0_3_1": [
+      "| {} |"
+    ],
+    "cell_rate_0_3_30": [
+      "| {} |"
+    ],
+    "cell_rate_0_3_7": [
+      "| {} |"
+    ],
+    "cell_rate_0_6_1": [
+      "| {} |"
+    ],
+    "cell_rate_0_6_30": [
+      "| {} |"
+    ],
+    "cell_rate_0_6_7": [
+      "| {} |"
+    ],
+    "cell_sample_0_01": [
+      "| {} |"
+    ],
+    "cell_sample_0_05": [
+      "| {} |"
+    ],
+    "cell_sample_0_1": [
+      "| {} |"
+    ],
+    "cell_sample_0_25": [
+      "| {} |"
+    ],
+    "cell_sample_0_5": [
+      "| {} |"
+    ],
+    "cell_sample_1_0": [
+      "| {} |"
+    ],
+    "cell_sev_0_05_1": [
+      "| {} |"
+    ],
+    "cell_sev_0_05_30": [
+      "| {} |"
+    ],
+    "cell_sev_0_05_7": [
+      "| {} |"
+    ],
+    "cell_sev_0_15_1": [
+      "| {} |"
+    ],
+    "cell_sev_0_15_30": [
+      "| {} |"
+    ],
+    "cell_sev_0_15_7": [
+      "| {} |"
+    ],
+    "cell_sev_0_3_1": [
+      "| {} |"
+    ],
+    "cell_sev_0_3_30": [
+      "| {} |"
+    ],
+    "cell_sev_0_3_7": [
+      "| {} |"
+    ],
+    "cell_sev_0_6_1": [
+      "| {} |"
+    ],
+    "cell_sev_0_6_30": [
+      "| {} |"
+    ],
+    "cell_sev_0_6_7": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_count_1": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_count_30": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_count_7": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_max_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_max_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_max_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_mean_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_mean_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_mean_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_sum_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_sum_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_0_0_sum_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_count_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_count_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_count_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_max_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_max_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_max_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_mean_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_mean_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_mean_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_sum_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_sum_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em06_sum_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_count_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_count_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_count_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_max_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_max_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_max_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_mean_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_mean_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_mean_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_sum_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_sum_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em09_sum_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_count_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_count_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_count_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_max_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_max_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_max_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_mean_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_mean_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_mean_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_sum_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_sum_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em12_sum_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_count_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_count_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_count_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_max_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_max_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_max_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_mean_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_mean_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_mean_amount_7": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_sum_amount_1": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_sum_amount_30": [
+      "| {} |"
+    ],
+    "cell_tol_1em15_sum_amount_7": [
+      "| {} |"
+    ],
+    "coverage_line_pct": [
+      "{} percent line coverage",
+      "{}% line coverage"
+    ],
+    "cross_engine_tests": [
+      "{} cross engine tests"
+    ],
+    "decision_detection": [
+      "decision check catches {}"
+    ],
+    "declared_prevalence": [
+      "declared prevalence of {}"
+    ],
+    "engine_at_tolerance": [
+      "at the configured tolerance it is {}"
+    ],
+    "engine_exact_order_dependent": [
+      "disagree on {}, and"
+    ],
+    "engine_exact_order_independent": [
+      "disagree on {} of rows"
+    ],
+    "engine_rows": [
+      "{} rows per feature"
+    ],
+    "engine_worst_float": [
+      "worst is {}"
+    ],
+    "engine_worst_float_share": [
+      "{} of rows disagree"
+    ],
+    "lean_coverage_line_pct": [
+      "{} percent without it"
+    ],
+    "lean_tests_total": [
+      "{} of them run"
+    ],
+    "logs_audited": [
+      "{} logs"
+    ],
+    "longest_window": [
+      "out to {} days"
+    ],
+    "material_logs": [
+      "material on {} of"
+    ],
+    "max_skew_share": [
+      "as high as {}"
+    ],
+    "median_decision_flips": [
+      "decision for {} of requests"
+    ],
+    "median_skew_share": [
+      "median of {} of requests"
+    ],
+    "not_checkable_share": [
+      "returns not-checkable {} of"
+    ],
+    "passes_without_ingest_time": [
+      "passes {} of them"
+    ],
+    "precision_at_declared": [
+      "a precision of {}"
+    ],
+    "rate_spread": [
+      "rate varies by {} across"
+    ],
+    "replay_detection": [
+      "catches {} of them"
+    ],
+    "requests_per_log": [
+      "{} requests"
+    ],
+    "resolution_floor": [
+      "resolution floor of {}"
+    ],
+    "sample_at_one_percent": [
+      "and a hundredth catches {}"
+    ],
+    "sample_at_ten_percent": [
+      "a tenth of them catches {}"
+    ],
+    "sample_requests_needed": [
+      "{} requests replayed"
+    ],
+    "sample_that_always_fires": [
+      "a {} sample of requests"
+    ],
+    "severity_longest": [
+      "against {} for the thirty"
+    ],
+    "severity_shortest": [
+      "loses {} of itself"
+    ],
+    "severity_spread": [
+      "severity varies by {}"
+    ],
+    "shortest_window": [
+      "a {} day window"
+    ],
+    "smallest_clean_tolerance": [
+      "everything agrees at {}"
+    ],
+    "tests_total": [
+      "{} tests"
+    ],
+    "true_skew_median_for_sampling": [
+      "true skew share of {}"
+    ],
+    "ulp_exact_alarm": [
+      "fires on {} of comparisons"
+    ],
+    "ulp_tolerant_alarm": [
+      "and on {} at the configured"
+    ]
+  },
+  "checked_documents": [
+    "README.md",
+    "docs/defense-guide.md",
+    "docs/adr/ADR-001-the-third-computation-and-why-it-exists.md",
+    "docs/adr/ADR-002-record-the-ingest-time-or-return-not-checkable.md",
+    "docs/adr/ADR-003-two-engines-and-why-one-is-optional.md",
+    "docs/adr/ADR-004-the-warm-up-period-is-part-of-the-corpus.md",
+    "docs/adr/ADR-005-one-tolerance-cannot-serve-both-kinds-of-aggregate.md"
+  ],
+  "metrics": {
+    "backfill_detection": 0.0,
+    "backfill_false_alarms": 0.0,
+    "bench_events_largest": 3455521,
+    "bench_largest_entities": 25600,
+    "bench_linearity": 0.942,
+    "bench_offline_large_ms": 2522.9,
+    "bench_offline_small_ms": 10.5,
+    "bench_python": "3.11.15",
+    "bench_repeats": 7,
+    "bench_replay_large_ms": 2482.3,
+    "bench_replay_ratio": 0.98,
+    "bench_smallest_entities": 100,
+    "cell_alarm_decision": 0.0,
+    "cell_alarm_distribution": 0.0,
+    "cell_alarm_row_backfill": 0.0,
+    "cell_alarm_row_replay": 0.0,
+    "cell_alarm_schema": 0.0,
+    "cell_bench_100_events": 13618,
+    "cell_bench_100_offline": 10.5,
+    "cell_bench_100_offline_p95": 11.4,
+    "cell_bench_100_ratio": 0.93,
+    "cell_bench_100_replay": 9.7,
+    "cell_bench_1600_events": 215525,
+    "cell_bench_1600_offline": 148.5,
+    "cell_bench_1600_offline_p95": 174.1,
+    "cell_bench_1600_ratio": 0.97,
+    "cell_bench_1600_replay": 143.7,
+    "cell_bench_25600_events": 3455521,
+    "cell_bench_25600_offline": 2522.9,
+    "cell_bench_25600_offline_p95": 2556.6,
+    "cell_bench_25600_ratio": 0.98,
+    "cell_bench_25600_replay": 2482.3,
+    "cell_bench_400_events": 54114,
+    "cell_bench_400_offline": 36.3,
+    "cell_bench_400_offline_p95": 42.3,
+    "cell_bench_400_ratio": 1.05,
+    "cell_bench_400_replay": 38.0,
+    "cell_bench_6400_events": 862955,
+    "cell_bench_6400_offline": 613.1,
+    "cell_bench_6400_offline_p95": 651.1,
+    "cell_bench_6400_ratio": 1.01,
+    "cell_bench_6400_replay": 622.0,
+    "cell_detect_decision": 1.0,
+    "cell_detect_distribution": 0.0,
+    "cell_detect_row_backfill": 0.0,
+    "cell_detect_row_replay": 1.0,
+    "cell_detect_schema": 0.0,
+    "cell_rate_0_05_1": 0.0324,
+    "cell_rate_0_05_30": 0.0332,
+    "cell_rate_0_05_7": 0.0332,
+    "cell_rate_0_0_1": 0.0,
+    "cell_rate_0_0_30": 0.0,
+    "cell_rate_0_0_7": 0.0,
+    "cell_rate_0_15_1": 0.107,
+    "cell_rate_0_15_30": 0.1084,
+    "cell_rate_0_15_7": 0.1084,
+    "cell_rate_0_3_1": 0.1955,
+    "cell_rate_0_3_30": 0.1993,
+    "cell_rate_0_3_7": 0.1993,
+    "cell_rate_0_6_1": 0.3606,
+    "cell_rate_0_6_30": 0.3653,
+    "cell_rate_0_6_7": 0.3653,
+    "cell_sample_0_01": 0.317,
+    "cell_sample_0_05": 0.883,
+    "cell_sample_0_1": 0.983,
+    "cell_sample_0_25": 1.0,
+    "cell_sample_0_5": 1.0,
+    "cell_sample_1_0": 1.0,
+    "cell_sev_0_05_1": 0.3175,
+    "cell_sev_0_05_30": 0.0113,
+    "cell_sev_0_05_7": 0.0487,
+    "cell_sev_0_15_1": 0.3294,
+    "cell_sev_0_15_30": 0.0118,
+    "cell_sev_0_15_7": 0.0502,
+    "cell_sev_0_3_1": 0.3553,
+    "cell_sev_0_3_30": 0.0124,
+    "cell_sev_0_3_7": 0.0533,
+    "cell_sev_0_6_1": 0.3921,
+    "cell_sev_0_6_30": 0.0137,
+    "cell_sev_0_6_7": 0.0589,
+    "cell_tol_0_0_count_1": 0.0,
+    "cell_tol_0_0_count_30": 0.0,
+    "cell_tol_0_0_count_7": 0.0,
+    "cell_tol_0_0_max_amount_1": 0.0,
+    "cell_tol_0_0_max_amount_30": 0.0,
+    "cell_tol_0_0_max_amount_7": 0.0,
+    "cell_tol_0_0_mean_amount_1": 0.166,
+    "cell_tol_0_0_mean_amount_30": 0.716,
+    "cell_tol_0_0_mean_amount_7": 0.56,
+    "cell_tol_0_0_sum_amount_1": 0.18,
+    "cell_tol_0_0_sum_amount_30": 0.788,
+    "cell_tol_0_0_sum_amount_7": 0.615,
+    "cell_tol_1em06_count_1": 0.0,
+    "cell_tol_1em06_count_30": 0.0,
+    "cell_tol_1em06_count_7": 0.0,
+    "cell_tol_1em06_max_amount_1": 0.0,
+    "cell_tol_1em06_max_amount_30": 0.0,
+    "cell_tol_1em06_max_amount_7": 0.0,
+    "cell_tol_1em06_mean_amount_1": 0.0,
+    "cell_tol_1em06_mean_amount_30": 0.0,
+    "cell_tol_1em06_mean_amount_7": 0.0,
+    "cell_tol_1em06_sum_amount_1": 0.0,
+    "cell_tol_1em06_sum_amount_30": 0.0,
+    "cell_tol_1em06_sum_amount_7": 0.0,
+    "cell_tol_1em09_count_1": 0.0,
+    "cell_tol_1em09_count_30": 0.0,
+    "cell_tol_1em09_count_7": 0.0,
+    "cell_tol_1em09_max_amount_1": 0.0,
+    "cell_tol_1em09_max_amount_30": 0.0,
+    "cell_tol_1em09_max_amount_7": 0.0,
+    "cell_tol_1em09_mean_amount_1": 0.0,
+    "cell_tol_1em09_mean_amount_30": 0.0,
+    "cell_tol_1em09_mean_amount_7": 0.0,
+    "cell_tol_1em09_sum_amount_1": 0.0,
+    "cell_tol_1em09_sum_amount_30": 0.0,
+    "cell_tol_1em09_sum_amount_7": 0.0,
+    "cell_tol_1em12_count_1": 0.0,
+    "cell_tol_1em12_count_30": 0.0,
+    "cell_tol_1em12_count_7": 0.0,
+    "cell_tol_1em12_max_amount_1": 0.0,
+    "cell_tol_1em12_max_amount_30": 0.0,
+    "cell_tol_1em12_max_amount_7": 0.0,
+    "cell_tol_1em12_mean_amount_1": 0.0,
+    "cell_tol_1em12_mean_amount_30": 0.0,
+    "cell_tol_1em12_mean_amount_7": 0.0,
+    "cell_tol_1em12_sum_amount_1": 0.0,
+    "cell_tol_1em12_sum_amount_30": 0.0,
+    "cell_tol_1em12_sum_amount_7": 0.0,
+    "cell_tol_1em15_count_1": 0.0,
+    "cell_tol_1em15_count_30": 0.0,
+    "cell_tol_1em15_count_7": 0.0,
+    "cell_tol_1em15_max_amount_1": 0.0,
+    "cell_tol_1em15_max_amount_30": 0.0,
+    "cell_tol_1em15_max_amount_7": 0.0,
+    "cell_tol_1em15_mean_amount_1": 0.0,
+    "cell_tol_1em15_mean_amount_30": 0.0,
+    "cell_tol_1em15_mean_amount_7": 0.0,
+    "cell_tol_1em15_sum_amount_1": 0.0,
+    "cell_tol_1em15_sum_amount_30": 0.0,
+    "cell_tol_1em15_sum_amount_7": 0.0,
+    "coverage_line_pct": 99.9,
+    "cross_engine_tests": 9,
+    "decision_detection": 1.0,
+    "declared_prevalence": 0.05,
+    "engine_at_tolerance": 0.0,
+    "engine_exact_order_dependent": 0.504,
+    "engine_exact_order_independent": 0.0,
+    "engine_rows": 3200,
+    "engine_worst_float": "sum_amount_30",
+    "engine_worst_float_share": 0.788,
+    "lean_coverage_line_pct": 90.3,
+    "lean_tests_total": 90,
+    "logs_audited": 400,
+    "longest_window": 30,
+    "material_logs": 367,
+    "max_skew_share": 0.17,
+    "median_decision_flips": 0.02,
+    "median_skew_share": 0.105,
+    "not_checkable_share": 1.0,
+    "passes_without_ingest_time": 0.0,
+    "precision_at_declared": 1.0,
+    "rate_spread": 1.01,
+    "replay_detection": 1.0,
+    "requests_per_log": 400,
+    "resolution_floor": 0.0025,
+    "sample_at_one_percent": 0.317,
+    "sample_at_ten_percent": 0.983,
+    "sample_requests_needed": 100,
+    "sample_that_always_fires": 0.25,
+    "severity_longest": 0.0118,
+    "severity_shortest": 0.3294,
+    "severity_spread": 27.9,
+    "shortest_window": 1,
+    "smallest_clean_tolerance": 1e-12,
+    "tests_total": 99,
+    "true_skew_median_for_sampling": 0.1037,
+    "ulp_exact_alarm": 1.0,
+    "ulp_tolerant_alarm": 0.0
+  },
+  "note": "every value here is produced by running the suite and the five experiments"
+}

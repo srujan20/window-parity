@@ -1,0 +1,77 @@
+{
+  "hardware": {
+    "python": "3.11.15",
+    "machine": "x86_64",
+    "platform": "Linux"
+  },
+  "windows": [
+    1,
+    7,
+    30
+  ],
+  "aggregates": [
+    "count",
+    "sum_amount",
+    "mean_amount",
+    "max_amount"
+  ],
+  "repeats": 7,
+  "rows": [
+    {
+      "entities": 100,
+      "events": 13618,
+      "requests": 100,
+      "offline_p50_ms": 10.46,
+      "offline_p95_ms": 11.361,
+      "backfill_p50_ms": 10.206,
+      "replay_p50_ms": 9.726,
+      "replay_p95_ms": 10.084,
+      "replay_over_offline": 0.93
+    },
+    {
+      "entities": 400,
+      "events": 54114,
+      "requests": 400,
+      "offline_p50_ms": 36.26,
+      "offline_p95_ms": 42.317,
+      "backfill_p50_ms": 35.941,
+      "replay_p50_ms": 37.979,
+      "replay_p95_ms": 40.761,
+      "replay_over_offline": 1.05
+    },
+    {
+      "entities": 1600,
+      "events": 215525,
+      "requests": 1600,
+      "offline_p50_ms": 148.52,
+      "offline_p95_ms": 174.061,
+      "backfill_p50_ms": 147.1,
+      "replay_p50_ms": 143.674,
+      "replay_p95_ms": 148.65,
+      "replay_over_offline": 0.97
+    },
+    {
+      "entities": 6400,
+      "events": 862955,
+      "requests": 6400,
+      "offline_p50_ms": 613.107,
+      "offline_p95_ms": 651.117,
+      "backfill_p50_ms": 657.907,
+      "replay_p50_ms": 622.029,
+      "replay_p95_ms": 666.973,
+      "replay_over_offline": 1.01
+    },
+    {
+      "entities": 25600,
+      "events": 3455521,
+      "requests": 25600,
+      "offline_p50_ms": 2522.932,
+      "offline_p95_ms": 2556.58,
+      "backfill_p50_ms": 2517.682,
+      "replay_p50_ms": 2482.286,
+      "replay_p95_ms": 2493.165,
+      "replay_over_offline": 0.98
+    }
+  ],
+  "linearity": 0.942
+}

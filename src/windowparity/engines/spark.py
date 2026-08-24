@@ -136,7 +136,10 @@ def compute_spark(log: EventLog, policy: Policy, mode: str, *, spark=None) -> Fe
 
         collected = aggregated.orderBy("entity_id").toPandas()
     finally:
-        if owned:
+        # Only when this function built the session. A caller that passed one in
+        # owns its lifetime, and stopping a shared session here would break the
+        # next call in a way that looks like a Spark problem.
+        if owned:  # pragma: no cover - the tests always pass a shared session
             active.stop()
 
     # A `sum` over no rows is null in Spark and NaN in the pandas implementation,
