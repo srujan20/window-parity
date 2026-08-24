@@ -1,6 +1,6 @@
 PY ?= python3
 
-.PHONY: help install lint test spark-test experiments bench charts receipts verify evidence pdf clean
+.PHONY: help install lint test spark-test full-test experiments bench charts receipts verify verify-lean evidence pdf clean
 
 help:
 	@echo "install      editable install with the dev extra"
@@ -12,7 +12,8 @@ help:
 	@echo "bench        time the three feature computations at five log sizes"
 	@echo "charts       redraw the cost chart from the benchmark json"
 	@echo "receipts     re-measure every figure, then check it against the documents"
-	@echo "verify       lint, test, receipts. The one command the README promises."
+	@echo "verify       lint, both suites, receipts. Needs the spark extra and a JVM"
+	@echo "verify-lean  lint and the lean suite, for a machine with no JVM"
 	@echo "evidence     diagram, screenshots, demo video and the README image check."
 	@echo "             Needs the evidence extra: pip install -e '.[evidence]'"
 	@echo "pdf          lay out the defense guide for offline reading"
@@ -62,7 +63,13 @@ receipts:
 	$(PY) tools/collect_metrics.py --skip-tests
 	$(PY) tools/check_numbers.py --strict
 
+# `verify` needs the spark extra and a JVM, and that is stated rather than
+# discovered: one of the five experiments is the cross engine one, and it refuses
+# to run on a single engine rather than publishing a disagreement rate of zero.
+# `verify-lean` is what a machine without a JVM can check.
 verify: lint test full-test receipts
+
+verify-lean: lint test
 
 evidence:
 	$(PY) tools/render_diagram.py

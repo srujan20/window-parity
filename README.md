@@ -225,7 +225,7 @@ python -m windowparity plan                          # what this configuration c
 python -m windowparity audit --seed 11               # the headline: the backfill check reports exactly zero. Exit 1
 python -m windowparity audit --no-ingest-time        # the same log at a store with only an event time. Exit 2, not a pass
 python -m windowparity audit --late-share 0          # nothing late, so the two sides are identical. Exit 0
-make verify                                          # lint, both suites, and every published figure re-measured
+make verify-lean                                     # lint and the suite, on a machine with no JVM
 ```
 
 `make help` lists every target. Everything is seeded and deterministic, so any figure in this document can be reproduced from a fresh clone rather than taken on trust.
@@ -236,7 +236,10 @@ For the second engine and the cross engine comparison:
 pip install -e ".[dev,spark]"                        # needs a JVM: check java -version first
 make spark-test                                      # the cross engine tests
 python -m windowparity engines --late-share 0        # pandas against Spark, exact and at tolerance
+make verify                                          # lint, both suites, and every published figure re-measured
 ```
+
+`make verify` needs the spark extra, and that is stated here rather than left to be discovered. One of the five experiments is the cross engine one, and it refuses to run on a single engine rather than publishing a disagreement rate of zero and calling it a measurement. `make verify-lean` is what a machine without a JVM can check.
 
 To audit your own pipeline, the input is an event log with two timestamps per event. That is the one requirement and it is the one most feature stores do not meet:
 
