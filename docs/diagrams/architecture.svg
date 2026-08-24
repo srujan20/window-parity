@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 884" width="1000" height="884" role="img">
+  <rect x="0" y="0" width="1000" height="884" fill="#ffffff" />
+  <text x="40" y="38" fill="#14171a" font-size="16" font-weight="650" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>Three computations of one windowed feature, and which checks tell them apart</tspan>
+  </text>
+  <rect x="40" y="62" width="920" height="96" rx="6" fill="#e8eef5" stroke="#a9bed4" stroke-width="1.2" />
+  <text x="54" y="87" fill="#14171a" font-size="13.5" font-weight="650" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>The event log, with the two timestamps this repository is about</tspan>
+  </text>
+  <text x="54" y="108" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>Every event carries an event_time, when it happened, and an ingest_time, when it became</tspan>
+  </text>
+  <text x="54" y="127" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>visible to a reader. Most feature stores record only the first. That single omission is</tspan>
+  </text>
+  <text x="54" y="146" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>why the parity check almost everyone ships cannot fail on a windowed feature.</tspan>
+  </text>
+  <text x="40" y="190" fill="#5b636b" font-size="11" font-weight="600" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>computed from the log</tspan>
+  </text>
+  <text x="342" y="184" fill="#7a5f16" font-size="11.5" font-weight="700" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <tspan>identical</tspan>
+  </text>
+  <text x="342" y="200" fill="#7a5f16" font-size="10" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <tspan>by construction</tspan>
+  </text>
+  <text x="657" y="184" fill="#355c24" font-size="11.5" font-weight="700" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <tspan>differs</tspan>
+  </text>
+  <text x="657" y="200" fill="#355c24" font-size="10" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <tspan>when events are late</tspan>
+  </text>
+  <rect x="40" y="212" width="290" height="186" rx="6" fill="#e8eef5" stroke="#a9bed4" stroke-width="1.2" />
+  <text x="54" y="237" fill="#14171a" font-size="13.5" font-weight="650" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>offline</tspan>
+  </text>
+  <text x="54" y="258" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>every event whose</tspan>
+  </text>
+  <text x="54" y="277" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>event_time is inside</tspan>
+  </text>
+  <text x="54" y="296" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>the window</tspan>
+  </text>
+  <text x="54" y="315" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan />
+  </text>
+  <text x="54" y="334" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>correct about what</tspan>
+  </text>
+  <text x="54" y="353" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>happened</tspan>
+  </text>
+  <rect x="355" y="212" width="290" height="186" rx="6" fill="#fdf0d8" stroke="#e5c583" stroke-width="1.2" />
+  <text x="369" y="237" fill="#14171a" font-size="13.5" font-weight="650" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>online, over the backfill</tspan>
+  </text>
+  <text x="369" y="258" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>the online code, run</tspan>
+  </text>
+  <text x="369" y="277" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>over the historical</tspan>
+  </text>
+  <text x="369" y="296" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>table. It filters on</tspan>
+  </text>
+  <text x="369" y="315" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>event_time, and every</tspan>
+  </text>
+  <text x="369" y="334" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>row is in front of it</tspan>
+  </text>
+  <text x="369" y="353" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan />
+  </text>
+  <text x="369" y="372" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>identical to offline</tspan>
+  </text>
+  <rect x="670" y="212" width="290" height="186" rx="6" fill="#eef4ea" stroke="#b3cba4" stroke-width="1.2" />
+  <text x="684" y="237" fill="#14171a" font-size="13.5" font-weight="650" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>online, replayed</tspan>
+  </text>
+  <text x="684" y="258" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>every event whose</tspan>
+  </text>
+  <text x="684" y="277" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>event_time is inside</tspan>
+  </text>
+  <text x="684" y="296" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>the window AND whose</tspan>
+  </text>
+  <text x="684" y="315" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>ingest_time is at or</tspan>
+  </text>
+  <text x="684" y="334" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>before the request</tspan>
+  </text>
+  <text x="684" y="353" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan />
+  </text>
+  <text x="684" y="372" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>correct about what</tspan>
+  </text>
+  <text x="684" y="391" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>was knowable</tspan>
+  </text>
+  <line x1="332" y1="305" x2="353" y2="305" stroke="#e5c583" stroke-width="3" />
+  <line x1="647" y1="305" x2="668" y2="305" stroke="#b3cba4" stroke-width="3" stroke-dasharray="5 4" />
+  <text x="40" y="428" fill="#5b636b" font-size="11" font-weight="600" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>the five checks, drawn under the pair each one compares</tspan>
+  </text>
+  <text x="40" y="446" fill="#5b636b" font-size="10" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>amber: a function of two frames equal by construction, so no lateness reaches it</tspan>
+  </text>
+  <rect x="40" y="452" width="220" height="116" rx="6" fill="#fdf0d8" stroke="#e5c583" stroke-width="1.2" />
+  <text x="54" y="477" fill="#14171a" font-size="13.5" font-weight="650" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>schema</tspan>
+  </text>
+  <text x="54" y="498" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>reads: names and dtypes</tspan>
+  </text>
+  <text x="54" y="515" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan />
+  </text>
+  <text x="54" y="532" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>blind to any value</tspan>
+  </text>
+  <line x1="150" y1="402" x2="150" y2="448" stroke="#9aa2aa" stroke-width="1.2" marker-end="url(#arrow)" />
+  <rect x="275" y="452" width="220" height="116" rx="6" fill="#fdf0d8" stroke="#e5c583" stroke-width="1.2" />
+  <text x="289" y="477" fill="#14171a" font-size="13.5" font-weight="650" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>distribution</tspan>
+  </text>
+  <text x="289" y="498" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>reads: two marginal</tspan>
+  </text>
+  <text x="289" y="515" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>distributions</tspan>
+  </text>
+  <text x="289" y="532" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan />
+  </text>
+  <text x="289" y="549" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>blind to a change that</tspan>
+  </text>
+  <text x="289" y="566" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>leaves them alone</tspan>
+  </text>
+  <line x1="385" y1="402" x2="385" y2="448" stroke="#9aa2aa" stroke-width="1.2" marker-end="url(#arrow)" />
+  <rect x="510" y="452" width="220" height="116" rx="6" fill="#fdf0d8" stroke="#e5c583" stroke-width="1.2" />
+  <text x="524" y="477" fill="#14171a" font-size="13.5" font-weight="650" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>row_backfill</tspan>
+  </text>
+  <text x="524" y="498" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>reads: two frames from</tspan>
+  </text>
+  <text x="524" y="515" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>the same table</tspan>
+  </text>
+  <text x="524" y="532" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan />
+  </text>
+  <text x="524" y="549" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>blind by construction</tspan>
+  </text>
+  <line x1="620" y1="402" x2="620" y2="448" stroke="#9aa2aa" stroke-width="1.2" marker-end="url(#arrow)" />
+  <rect x="745" y="452" width="215" height="116" rx="6" fill="#eef4ea" stroke="#b3cba4" stroke-width="1.2" />
+  <text x="759" y="477" fill="#14171a" font-size="13.5" font-weight="650" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>row_replay</tspan>
+  </text>
+  <text x="759" y="498" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>reads: an ingest time</tspan>
+  </text>
+  <text x="759" y="515" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>per event</tspan>
+  </text>
+  <text x="759" y="532" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan />
+  </text>
+  <text x="759" y="549" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>sees the skew</tspan>
+  </text>
+  <line x1="852" y1="402" x2="852" y2="448" stroke="#9aa2aa" stroke-width="1.2" marker-end="url(#arrow)" />
+  <rect x="745" y="672" width="215" height="116" rx="6" fill="#eef4ea" stroke="#b3cba4" stroke-width="1.2" />
+  <text x="759" y="697" fill="#14171a" font-size="13.5" font-weight="650" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>decision</tspan>
+  </text>
+  <text x="759" y="718" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>reads: the model, and</tspan>
+  </text>
+  <text x="759" y="735" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>both frames</tspan>
+  </text>
+  <text x="759" y="752" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan />
+  </text>
+  <text x="759" y="769" fill="#5b636b" font-size="11.5" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>sees what a person did</tspan>
+  </text>
+  <rect x="40" y="672" width="690" height="116" rx="6" fill="#f2f4f6" stroke="#5b636b" stroke-width="1.2" />
+  <text x="54" y="697" fill="#14171a" font-size="13.5" font-weight="650" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>Three verdicts, and the third is the point</tspan>
+  </text>
+  <text x="54" y="718" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>parity-holds, exit 0, only when every check that could run did run.</tspan>
+  </text>
+  <text x="54" y="737" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>skew-detected, exit 1.   not-checkable, exit 2, when the log carries no ingest time</tspan>
+  </text>
+  <text x="54" y="756" fill="#5b636b" font-size="11.5" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>and the checks that would have found a lateness skew were skipped. That is not a pass.</tspan>
+  </text>
+  <line x1="852" y1="570" x2="852" y2="668" stroke="#9aa2aa" stroke-width="1.2" marker-end="url(#arrow)" />
+  <line x1="150" y1="570" x2="150" y2="668" stroke="#9aa2aa" stroke-width="1.2" marker-end="url(#arrow)" />
+  <line x1="385" y1="570" x2="385" y2="668" stroke="#9aa2aa" stroke-width="1.2" marker-end="url(#arrow)" />
+  <line x1="620" y1="570" x2="620" y2="668" stroke="#9aa2aa" stroke-width="1.2" marker-end="url(#arrow)" />
+  <text x="40" y="818" fill="#5b636b" font-size="11" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>The dividing line is what each check is a function of, not how carefully it was written.</tspan>
+  </text>
+  <text x="40" y="837" fill="#5b636b" font-size="11" font-weight="400" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" text-anchor="start">
+    <tspan>Nothing in the amber column reads an ingest time, so nothing in it can respond to one.</tspan>
+  </text>
+  <text x="40" y="860" fill="#9aa2aa" font-size="10" font-weight="400" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start">
+    <tspan>tools/render_diagram.py, text and tspan only, no foreignObject</tspan>
+  </text>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "file": "docs/diagrams/architecture.svg",
+  "width": 1000,
+  "height": 884,
+  "generated_by": "tools/render_diagram.py",
+  "labels": "text and tspan only, no foreignObject",
+  "background": "one opaque rectangle covering the whole viewBox",
+  "boxes": 9,
+  "bytes": 17713
+}
