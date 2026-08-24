@@ -87,7 +87,13 @@ jobs:
         with:
           distribution: temurin
           java-version: "17"
-      - run: pip install -e ".[dev,spark]"
+      # pyspark publishes an sdist and no wheel, so pip builds it here. An old
+      # setuptools fails that build with an AttributeError about install_layout,
+      # which reads as a pyspark problem and is a build backend problem, so the
+      # backend is upgraded first rather than left to whatever the image shipped.
+      - run: |
+          pip install --upgrade pip setuptools wheel
+          pip install -e ".[dev,spark]"
       - name: The cross engine tests
         run: python -m pytest -q -m spark
       - name: The full suite, which is where the published coverage comes from
@@ -122,6 +128,7 @@ jobs:
           distribution: temurin
           java-version: "17"
       - run: |
+          pip install --upgrade pip setuptools wheel
           pip install -r requirements-receipts.txt
           pip install -e ".[dev,spark]"
       - name: Both suites, so the collector can read the reports
