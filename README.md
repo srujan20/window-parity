@@ -254,7 +254,7 @@ If your events carry only an event time, this tool will tell you so and exit 2 r
 In another repository, as a step:
 
 ```yaml
-- uses: srujan20/window-parity@main
+- uses: srujan20/window-parity@v1.0.0
   with:
     policy: configs/policy.yaml
     not-checkable-fails: "false"    # exit 2 warns rather than blocks, until you have the column
