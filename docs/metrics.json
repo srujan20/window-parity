@@ -538,7 +538,6 @@
   },
   "checked_documents": [
     "README.md",
-    "docs/defense-guide.md",
     "docs/adr/ADR-001-the-third-computation-and-why-it-exists.md",
     "docs/adr/ADR-002-record-the-ingest-time-or-return-not-checkable.md",
     "docs/adr/ADR-003-two-engines-and-why-one-is-optional.md",
@@ -725,5 +724,8 @@
     "ulp_exact_alarm": 1.0,
     "ulp_tolerant_alarm": 0.0
   },
-  "note": "every value here is produced by running the suite and the five experiments"
+  "note": "every value here is produced by running the suite and the five experiments",
+  "optional_documents": [
+    "docs/defense-guide.md"
+  ]
 }

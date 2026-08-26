@@ -362,13 +362,16 @@ def main(argv: list[str] | None = None) -> int:
         "anchors": {name: ANCHORS[name] for name in metrics},
         "checked_documents": [
             "README.md",
-            "docs/defense-guide.md",
             "docs/adr/ADR-001-the-third-computation-and-why-it-exists.md",
             "docs/adr/ADR-002-record-the-ingest-time-or-return-not-checkable.md",
             "docs/adr/ADR-003-two-engines-and-why-one-is-optional.md",
             "docs/adr/ADR-004-the-warm-up-period-is-part-of-the-corpus.md",
             "docs/adr/ADR-005-one-tolerance-cannot-serve-both-kinds-of-aggregate.md",
         ],
+        # Checked when present, skipped when not. The defense guide is an
+        # interview document rather than a deliverable, so a public checkout
+        # may reasonably not carry it, and CI should not fail for that.
+        "optional_documents": ["docs/defense-guide.md"],
         "note": "every value here is produced by running the suite and the five experiments",
     }
     destination = DOCS / "metrics.json"
