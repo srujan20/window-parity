@@ -110,6 +110,49 @@ jobs:
           sys.exit(0 if covered >= floor else 1)
           PY
 
+  # The tool run the way a consumer would run it, through its own composite action.
+  # This is the only job that would notice `action.yml` drifting from the CLI it
+  # wraps, and a step that has only ever seen exit 0 is not testing an exit code, so
+  # every verdict the action's inputs can reach is asserted here.
+  #
+  # `warn-only` appears on exactly one step per verdict set, and only on the exit 1
+  # one. Exit 1 is the finding this repository exists to report, so the action is
+  # meant to fail a step on it, and a job that quietly turned that off everywhere
+  # would be testing a tool nobody runs. The verdict and the exit code are still
+  # asserted from the step's outputs.
+  action:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./
+        id: skew
+        with:
+          late-share: "0.2"
+          warn-only: "true"
+      - name: A fifth of the events arriving late produces a real skew
+        run: |
+          echo "verdict ${{ steps.skew.outputs.verdict }}, exit ${{ steps.skew.outputs.exit-code }}"
+          test "${{ steps.skew.outputs.verdict }}" = "skew-detected"
+          test "${{ steps.skew.outputs.exit-code }}" = "1"
+      - uses: ./
+        id: blind
+        with:
+          no-ingest-time: "true"
+      - name: A store with only an event time cannot be checked, and says so
+        run: |
+          echo "verdict ${{ steps.blind.outputs.verdict }}"
+          test "${{ steps.blind.outputs.verdict }}" = "not-checkable"
+          test "${{ steps.blind.outputs.exit-code }}" = "2"
+      - uses: ./
+        id: exact
+        with:
+          late-share: "0"
+      - name: Nothing late is the exact anchor, and parity holds there
+        run: |
+          echo "verdict ${{ steps.exact.outputs.verdict }}"
+          test "${{ steps.exact.outputs.verdict }}" = "parity-holds"
+          test "${{ steps.exact.outputs.exit-code }}" = "0"
+
   # The only job that re-measures a published rate, with pinned dependency
   # versions. It needs the spark extra because one of the five experiments is the
   # cross engine one, and that experiment refuses to run on a single engine
